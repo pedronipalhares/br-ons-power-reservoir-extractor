@@ -1,0 +1,25 @@
+{
+  "name": "Brazil · ONS power reservoir",
+  "hosts": [
+    "dados.ons.org.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_ons_power_reservoir",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_ONS_LOAD_DAILY.csv",
+          "BR_ONS_RESERVOIR_DAILY.csv",
+          "INFO - BR_ONS_LOAD_DAILY.csv",
+          "INFO - BR_ONS_RESERVOIR_DAILY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
