@@ -10,7 +10,7 @@ Track electricity load alongside reservoir conditions. Compare the same subsyste
 
 **Source** — `dados.ons.org.br`
 
-1. [br_ons_power_reservoir](extractors/br_ons_power_reservoir.py) → `BR_ONS_LOAD_DAILY.csv`, `BR_ONS_RESERVOIR_DAILY.csv`, `INFO - BR_ONS_LOAD_DAILY.csv` and additional files.
+1. [br_ons_power_reservoir](extractors/br_ons_power_reservoir.py) → `BR_ONS_LOAD_DAILY.csv`, `BR_ONS_RESERVOIR_DAILY.csv`.
 
 **Implementation guide** — [`_build_session()`](extractors/br_ons_power_reservoir.py#L68) · [`_fetch_csv()`](extractors/br_ons_power_reservoir.py#L115) · [`_process_ear()`](extractors/br_ons_power_reservoir.py#L181) · [`_process_load()`](extractors/br_ons_power_reservoir.py#L204) · [`run()`](extractors/br_ons_power_reservoir.py#L256)
 
@@ -48,8 +48,6 @@ Look under `datasets/`. The runner checks for populated files and reports how ma
 | --- | --- |
 | `BR_ONS_LOAD_DAILY.csv` | `Date`, `Subsystem`, `Subsystem_Code`, `Load_MWmed` |
 | `BR_ONS_RESERVOIR_DAILY.csv` | `Date`, `Subsystem`, `Subsystem_Code`, `EAR_Pct`, `EAR_MWmonth`, `EAR_Max_MWmonth` |
-| `INFO - BR_ONS_LOAD_DAILY.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO - BR_ONS_RESERVOIR_DAILY.csv` | Source-dependent fields. Inspect the output header. |
 
 ## Inspect a result
 
